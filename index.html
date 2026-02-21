@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vive la Magia de Mochima: Guía de Playa Colorada</title>
+    <meta name="description" content="Descubre Playa Colorada en Anzoátegui. Guía de viaje con los mejores tips sobre transporte, gastronomía y posadas. ¡Planifica tu escape con Caturanz!">
+    <meta name="keywords" content="Playa Colorada, Parque Nacional Mochima, Turismo en Anzoátegui, Qué hacer en Sucre y Anzoátegui">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="author" content="Cámara de Turismo de Anzoátegui (Caturanz)">
+</head>
+<body>
+    <header>
+        <h1>Vive la Magia de Mochima: Guía Completa de Playa Colorada</h1>
+        <p>Bienvenido al corazón del oriente venezolano. Si sueñas con playas donde la montaña se mezcla con un mar turquesa y arenas rojizas únicas, Playa Colorada te espera. Desde la <strong>Cámara de Turismo de Anzoátegui (Caturanz)</strong> te invitamos a descubrir este paraíso.</p>
+    </header>
+    <main>
+        <div class="list">
+            <h2>¿Qué encontrarás en esta guía?</h2>
+            <ul>
+                <li>
+                    <div class="summary"><a href="#ubicacion">Ubicación de Playa Colorada</a></div>
+                    <div class="details">Playa Colorada se ubica en la frontera entre Anzoátegui y Sucre, dentro del Parque Nacional Mochima. Su arena rojiza y las montañas cercanas crean un paisaje único en el oriente venezolano.</div>
+                </li>
+                <li>
+                    <div class="summary"><a href="#como-llegar">Cómo llegar a Playa Colorada</a></div>
+                    <div class="details">Puedes tomar la Troncal 9 desde Puerto La Cruz (aprox. 45 minutos en vehículo). También hay transporte público desde el terminal o rutas marítimas contratando un peñero desde Paseo de la Cruz y el Mar.</div>
+                </li>
+                <li>
+                    <div class="summary"><a href="#actividades">Actividades para disfrutar en Playa Colorada</a></div>
+                    <div class="details">Snorkeling, buceo, paseos en bote a islas cercanas como Isla de Plata y Las Maritas, y senderismo fotográfico en miradores con vistas impresionantes de la bahía.</div>
+                </li>
+                <li>
+                    <div class="summary"><a href="#comida-alojamiento">Dónde comer y alojarse cerca de Playa Colorada</a></div>
+                    <div class="details">Prueba pescado frito, consomé de chipichipi y arepa de cazón. Hospédate en posadas locales o en hoteles de Lechería si prefieres más comodidades; también hay zonas de camping autorizadas.</div>
+                </li>
+                <li>
+                    <div class="summary"><a href="#consejos">Consejos para tu visita a Playa Colorada</a></div>
+                    <div class="details">No recojas arena ni caracoles, usa bloqueador biodegradable, gestiona tus residuos y apoya la economía local comprando artesanías y consumiendo en comercios del pueblo.</div>
+                </li>
+                <li>
+                    <div class="summary"><a href="#planifica-viaje">Planifica tu viaje con Caturanz</a></div>
+                    <div class="details">Caturanz trabaja con prestadores certificados para ofrecerte opciones seguras y de calidad. Si quieres contacto con posadas o agencias aliadas, podemos ayudarte a coordinarlo.</div>
+                </li>
+                <li>
+                    <div class="summary"><a href="#descubre-playa">¡No esperes más para descubrir Playa Colorada!</a></div>
+                    <div class="details">Playa Colorada ofrece experiencias para todo tipo de viajeros: desde relajación junto al mar hasta aventuras de snorkeling y senderismo. Prepárate para descubrir el color de nuestro mar.</div>
+                </li>
+                <li>
+                    <div class="summary"><a href="#Imagenes-de-referencia">Imágenes de referencia de Playa Colorada</a></div>
+                    <div class="details">¡Imágenes de referencia de Playa Colorada! Descubre el paisaje único de esta playa con arena rojiza y montañas cercanas. ¡No te pierdas las vistas impresionantes!<img src="imagenes/playa_piscina.jpg" alt="Imagen de Playa Colorada"></div>
+                </li>
+                <li>
+                    <div class="summary"><a href="#contacto">Contacto y más información</a></div>
+                    <div class="details">Para más detalles sobre Playa Colorada o cualquier destino en Anzoátegui, contáctanos a través de nuestras redes sociales o visita nuestra página web. ¡Estamos aquí para ayudarte a planificar tu viaje perfecto!</div>
+                </li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Cámara de Turismo de Anzoátegui (Caturanz). Todos los derechos reservados.</p>
+    </footer>
+        <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            document.querySelectorAll('main ul li').forEach(function(li){
+                li.addEventListener('click', function(e){
+                    // Prevent following anchor when clicking the container
+                    if(e.target.tagName.toLowerCase() !== 'a') e.preventDefault();
+                    li.classList.toggle('expanded');
+                });
+            });
+        });
+        </script>
+</body>
+</html>
